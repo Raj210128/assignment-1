@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Interactive Resume</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="logo">MyPortfolio</div>
+        <ul class="nav-links">
+            <li><a href="#home" class="active">Bio-Data</a></li>
+            <li><a href="#resume">Resume</a></li>
+        </ul>
+        <button id="theme-toggle">🌙 Dark Mode</button>
+    </nav>
+
+    <section id="home" class="page-section">
+        <div class="container">
+            <h1 class="typing-effect">Hello, I'm <span id="name-placeholder">Raj vardhan</span></h1>
+            <p class="subtitle">Web Developer | Designer | Coder</p>
+            
+            <div class="bio-card">
+                <h2>Bio-Data</h2>
+                <ul>
+                    <li><strong>DOB:</strong> Dec 10, 2004</li>
+                    <li><strong>Nationality:</strong> Indian</li>
+                    <li><strong>Languages:</strong> English, Hindi</li>
+                    <li><strong>Hobbies:</strong> Coding, Chess, Photography</li>
+                </ul>
+                <button class="btn" onclick="scrollToResume()">View My Resume</button>
+            </div>
+        </div>
+    </section>
+
+    <section id="resume" class="page-section hidden">
+        <div class="container">
+            <h2>Professional Resume</h2>
+            
+            <div class="resume-block">
+                <h3>Education</h3>
+                <div class="item">
+                    <h4>B.Tech in Computer Science</h4>
+                    <p>Bangalore institute of technology | 2023 - 2027</p>
+                    <p>CGPA: 9.0</p>
+                </div>
+            </div>
+
+            <div class="resume-block">
+                <h3>Technical Skills</h3>
+                <div class="skill-container">
+                    <p>HTML/CSS</p>
+                    <div class="progress-bar"><div class="fill" style="width: 90%"></div></div>
+                </div>
+                <div class="skill-container">
+                    <p>JavaScript</p>
+                    <div class="progress-bar"><div class="fill" style="width: 75%"></div></div>
+                </div>
+                <div class="skill-container">
+                    <p>PHP/MySQL</p>
+                    <div class="progress-bar"><div class="fill" style="width: 60%"></div></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2025 Created for Web Programming Assignment</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
